@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth — The Rivera Household Budget</title>
+<meta name="description" content="Hearth keeps one household's money in one calm place: what came in, what went out, what is due, and what is being saved for.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">⌂</span>
+      <span class="brand-name">Hearth</span>
+      <span class="brand-sub">household budget</span>
+    </a>
+    <nav class="mainnav" aria-label="Main">
+      <a href="#/" data-nav="dashboard">Dashboard</a>
+      <a href="#/transactions" data-nav="transactions">Transactions</a>
+      <a href="#/budgets" data-nav="budgets">Budgets</a>
+      <a href="#/bills" data-nav="bills">Bills</a>
+      <a href="#/goals" data-nav="goals">Goals</a>
+    </nav>
+    <div class="month-switch" role="group" aria-label="Month">
+      <button id="month-prev" type="button" aria-label="Previous month">‹</button>
+      <span id="month-label">November 2026</span>
+      <button id="month-next" type="button" aria-label="Next month">›</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="view"></main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <p><strong>Hearth</strong> — a household budget kept by the Rivera family, Maya &amp; Daniel, with Sofia (9) and Leo (6).
+    Every figure on this site is their real November 2026 money, kept up to date by hand.</p>
+    <p class="fine">Money in, money out, money set aside. Nothing here leaves this household: no account is linked, no data is sold, no ads.</p>
+  </div>
+</footer>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>
